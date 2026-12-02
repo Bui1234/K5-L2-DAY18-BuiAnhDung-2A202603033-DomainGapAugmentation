@@ -1,0 +1,14 @@
+{
+  "note": "Lat ngang anh voi xac suat 50% de cai thien kha nang phat hien vat the.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
